@@ -1,6 +1,6 @@
 # Dr. Maya Reynolds — Clinical Psychologist Website (Next.js)
 
-A pixel-perfect, fully responsive clone built with **Next.js 15 (App Router)**, **Tailwind CSS 3.4**, and **Framer Motion 11**.
+
 
 ## 🚀 Quick Start
 
