@@ -105,7 +105,7 @@ export default function Header() {
       role="banner"
     >
       <nav
-        className="mx-auto max-w-6xl px-6 md:px-8 flex items-center justify-between h-16"
+        className="mx-auto max-w-[93rem] px-6 md:px-8 flex items-center justify-between h-16"
         aria-label="Main navigation"
       >
         {/* Brand */}

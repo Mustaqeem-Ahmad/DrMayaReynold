@@ -17,10 +17,10 @@ export default function Hero() {
 
   return (
     <section
-      className="min-h-screen flex items-center bg-background pt-20 pb-12 overflow-hidden"
+      className="min-h-screen  flex items-center bg-background pt-20 pb-12 overflow-hidden"
       aria-label="Introduction"
     >
-      <div className="mx-auto  max-w-6xl px-6 md:px-8 w-full">
+      <div className="mx-auto   max-w-[91rem] px-6 md:px-8 w-full">
         <div className="grid gap-12 items-center md:grid-cols-2 md:gap-16">
           {/* Image */}
           <motion.div
@@ -29,14 +29,14 @@ export default function Hero() {
             transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
             className="relative"
           >
-            <div className="aspect-[3/4] rounded-3xl overflow-hidden bg-muted shadow-[0_25px_50px_-12px_rgb(0_0_0/0.08)]">
+            <div className="h-[54.7rem] w-[36rem] mt-8 rounded-t-full overflow-hidden bg-muted shadow-[0_25px_50px_-12px_rgb(0_0_0/0.08)]">
               <Image
                 src='/Dr. Maya Reynolds.png'
                 alt="Dr. Maya Reynolds, Licensed Clinical Psychologist in Santa Monica "
                 width={600}
                 height={800}
                 priority
-                className="w-full h-full object-cover hover:scale-[1.03] transition-transform duration-[6000ms] ease-[cubic-bezier(0.16,1,0.3,1)]"
+                className="w-full  h-full object-cover hover:scale-[1.03] transition-transform duration-[6000ms] ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
             </div>
             {/* Decorations */}  
