@@ -43,7 +43,7 @@ export default function Contact() {
             </a>
           </div>
           <p className="text-primary-foreground/50 text-sm mt-5">
-            In-person sessions · Monday–Thursday · Santa Monica, CA
+            In-person sessions · Monday–Thursday · 9:00 AM – 6:00 PM · Santa Monica, CA
           </p>
         </ScrollAnimator>
       </div>
